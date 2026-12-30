@@ -1,0 +1,8 @@
+{
+  "name": "pocket-poker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Texas Hold'em for a group of phones. No cards, chips or dealer needed.",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" }
+}
